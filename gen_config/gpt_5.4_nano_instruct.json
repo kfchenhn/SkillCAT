@@ -1,0 +1,6 @@
+{
+  "temperature": 1.0,
+  "top_p": 1.0,
+  "timeout": 600,
+  "max_tokens": 8192
+}
